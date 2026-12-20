@@ -1,0 +1,63 @@
+{
+  "name": "sample_portrait",
+  "output": "tools/test/out/sample_portrait.mp4",
+  "format": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "preset": "portrait"
+  },
+  "color_grade": "neutral_punch",
+  "loudnorm": {
+    "enabled": true,
+    "target_i": -14.0,
+    "target_tp": -1.0,
+    "target_lra": 11.0
+  },
+  "audio_ducking": {
+    "enabled": true
+  },
+  "clips": [
+    {
+      "type": "video",
+      "path": "tools/test/media/clip_silent.mp4",
+      "in": 0.0,
+      "out": 2.0,
+      "fit": "contain_blur"
+    },
+    {
+      "type": "photo",
+      "path": "tools/test/media/sample_portrait.jpg",
+      "duration": 2.0,
+      "zoom_from": 1.0,
+      "zoom_to": 1.04,
+      "fit": "cover"
+    }
+  ],
+  "music": [
+    {
+      "path": "tools/test/media/sample_music.wav",
+      "start": 0.0,
+      "end": 4.0,
+      "volume_db": -9.0,
+      "fade_in": 0.4,
+      "fade_out": 0.6,
+      "duck": false
+    }
+  ],
+  "captions": {
+    "burn_in": true,
+    "items": [
+      {
+        "start": 0.2,
+        "end": 1.9,
+        "text": "Portrait *blur-fill* safe area"
+      },
+      {
+        "start": 2.1,
+        "end": 3.8,
+        "text": "9:16 *Reel* ready!"
+      }
+    ]
+  }
+}

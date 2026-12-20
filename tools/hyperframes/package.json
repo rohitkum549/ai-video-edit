@@ -1,0 +1,11 @@
+{
+  "name": "tripstudio-hyperframes",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "render": "hyperframes render --output out/motion.mp4"
+  },
+  "dependencies": {
+    "hyperframes": "^0.10.49"
+  }
+}

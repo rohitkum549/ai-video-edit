@@ -1,0 +1,22 @@
+{
+  "name": "tripstudio-remotion",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio",
+    "render:title": "remotion render src/index.ts TripTitle out/title.mp4 --concurrency=1",
+    "render:portrait": "remotion render src/index.ts TripTitlePortrait out/title_portrait.mp4 --concurrency=1"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

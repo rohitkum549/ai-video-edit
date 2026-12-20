@@ -1,0 +1,1 @@
+Revise the latest BoysTrip export using its saved timeline. Treat my times as positions in that export. Preserve all unrelated shots, exclusions and audio choices. Build the next version from source, update subtitles and credits, run the same checks as prompts/02-edit.txt and keep prior versions. Apply these changes:

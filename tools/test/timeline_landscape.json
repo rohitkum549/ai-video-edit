@@ -1,0 +1,99 @@
+{
+  "name": "sample_landscape",
+  "output": "tools/test/out/sample_landscape.mp4",
+  "format": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "preset": "landscape"
+  },
+  "color_grade": "warm_cinematic",
+  "loudnorm": {
+    "enabled": true,
+    "target_i": -14.0,
+    "target_tp": -1.0,
+    "target_lra": 11.0
+  },
+  "audio_ducking": {
+    "enabled": true,
+    "threshold": 0.03,
+    "ratio": 6,
+    "attack_ms": 20,
+    "release_ms": 300
+  },
+  "clips": [
+    {
+      "type": "video",
+      "path": "tools/test/media/clip_with_audio.mp4",
+      "in": 0.5,
+      "out": 3.0,
+      "keep_audio": true,
+      "volume_db": -2.0
+    },
+    {
+      "type": "video",
+      "path": "tools/test/media/clip_silent.mp4",
+      "in": 0.0,
+      "out": 2.0,
+      "keep_audio": true
+    },
+    {
+      "type": "photo",
+      "path": "tools/test/media/sample_photo.jpg",
+      "duration": 2.5,
+      "zoom_from": 1.0,
+      "zoom_to": 1.05,
+      "fade_out": 0.3
+    }
+  ],
+  "music": [
+    {
+      "path": "tools/test/media/sample_music.wav",
+      "start": 0.0,
+      "end": 7.0,
+      "volume_db": -10.0,
+      "fade_in": 0.5,
+      "fade_out": 1.0,
+      "duck": true
+    }
+  ],
+  "sfx": [
+    {
+      "path": "tools/test/media/sample_sfx.wav",
+      "start": 2.5,
+      "volume_db": -3.0
+    }
+  ],
+  "overlays": [
+    {
+      "path": "assets/stickers/arrow.svg",
+      "start": 2.7,
+      "end": 4.3,
+      "x": "W-w-120",
+      "y": "120",
+      "width": 200,
+      "fade_in": 0.2,
+      "fade_out": 0.2
+    }
+  ],
+  "captions": {
+    "burn_in": true,
+    "items": [
+      {
+        "start": 0.3,
+        "end": 2.3,
+        "text": "Original sound + *ducked* music"
+      },
+      {
+        "start": 2.7,
+        "end": 4.3,
+        "text": "Silent clip + *SVG* arrow"
+      },
+      {
+        "start": 4.7,
+        "end": 6.8,
+        "text": "Photo *Ken Burns* + grade"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+# Local environments, IDE settings, and caches
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+*.bak
+
+# Local binaries, temp files, node_modules, and render outputs
+tools/bin/
+tools/tmp/
+tools/remotion/node_modules/
+tools/remotion/out/
+tools/hyperframes/node_modules/
+tools/hyperframes/out/
+tools/hyperframes/.hyperframes/
+tools/test/media/
+tools/test/out/
+
+# Heavy media & audio/video asset packs (keep lightweight fonts, LUTs, SVGs, credits)
+assets/music/*
+!assets/music/CREDITS.txt
+assets/sfx/
+assets/motion/
+assets/memes/
+
+# Personal projects, footage, exports, and trip-specific media (keep clean starter template)
+projects/*
+!projects/BoysTrip/
+projects/BoysTrip/*
+!projects/BoysTrip/brief.md
+!projects/BoysTrip/cues.csv
+
+# Safety net: never accidentally commit videos, raw media, or large audio files
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.aac
+*.ogg
+*.heic
+*.HEIC
+
+# Keep tiny template timing reference clip (37 KB) referenced in README.md
+!styles/motion/Timing.mp4
