@@ -1,0 +1,12 @@
+# New trip
+- Preset: friends
+- Format: 1920x1080 landscape
+- Target: 3 to 5 minutes if footage supports it. Shorten freely to avoid filler.
+- Captions: Roman Hinglish for spoken lines, full SRT and selective burned-in highlights
+- Review draft before final: no
+- Lead: Rohit if identified. Balance friends and include the person behind the camera.
+- Destination, dates, names and pronunciation:
+- Must include:
+- Exclude or blur:
+- Preferred songs and offsets:
+- Closing message:

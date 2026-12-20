@@ -1,0 +1,39 @@
+{
+  "detected_at": "2026-12-19",
+  "os": "Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+  "arch": "x86_64",
+  "cpu": {
+    "model": "Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz",
+    "physical_cores": 4,
+    "logical_threads": 8
+  },
+  "memory": {
+    "total_gib": 7.6,
+    "available_at_setup_gib": 1.5,
+    "swap_total_gib": 7.5
+  },
+  "disk": {
+    "mount": "/home",
+    "free_gib": 99
+  },
+  "gpu": {
+    "device": "Intel Corporation Kaby Lake-R GT2 [UHD Graphics 620]",
+    "cuda_available": false,
+    "rocm_available": false,
+    "vaapi_node": "/dev/dri/renderD128",
+    "vaapi_drivers_note": "i965_drv_video.so present; test h264_vaapi explicitly before relying on it."
+  },
+  "recommended_defaults": {
+    "ffmpeg_encoder": "libx264",
+    "ffmpeg_preset_draft": "ultrafast",
+    "ffmpeg_preset_final": "veryfast",
+    "ffmpeg_crf": 20,
+    "ffmpeg_threads": 4,
+    "whisper_model": "base",
+    "whisper_device": "cpu",
+    "whisper_fp16": false,
+    "remotion_concurrency": 1,
+    "hyperframes_workers": 1,
+    "node_lts": "v24.18.0"
+  }
+}
